@@ -1,0 +1,37 @@
+{
+  "app_name": "Full Body Fitness",
+  "version": "1.0.0",
+  "description": "Programme de remise en forme avec chaise romaine - 3 séances par semaine",
+  "duree_seance_min": 20,
+  "duree_seance_max": 25,
+  "seances_par_semaine": 3,
+  "repos_defaut_secondes": 30,
+  "options_repos": [30, 60, 90],
+  "niveaux": ["débutant", "intermédiaire", "avancé"],
+  "groupes_musculaires": ["poitrine", "dos", "jambes", "abdominaux", "épaules"],
+  "programme": {
+    "jour1": {
+      "nom": "Lundi",
+      "muscles": ["poitrine", "abdominaux"]
+    },
+    "jour2": {
+      "nom": "Mercredi",
+      "muscles": ["dos", "épaules"]
+    },
+    "jour3": {
+      "nom": "Vendredi",
+      "muscles": ["jambes", "abdominaux"]
+    }
+  },
+  "couleurs_imc": {
+    "insuffisant": "#0066ff",
+    "normal": "#00cc00",
+    "surpoids": "#ff9900",
+    "obesite": "#cc0000"
+  },
+  "limites_imc": {
+    "insuffisant": 18.5,
+    "normal": 25,
+    "surpoids": 30
+  }
+}
